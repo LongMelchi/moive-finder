@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "9261b0072b03b001",
+        "id": "a05369c234015c37",
         "type": "tabs",
         "children": [
           {
-            "id": "663d4c1533e00328",
+            "id": "a5127dfb4ce058cd",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -184,8 +184,13 @@
       "bases:新建数据库": false
     }
   },
-  "active": "663d4c1533e00328",
+  "active": "a5127dfb4ce058cd",
   "lastOpenFiles": [
+    "movie-finder/src/index.css",
+    "movie-finder/src/types/movie.ts",
+    "movie-finder/src/types",
+    "README.md",
+    "Movie_Finder学习指南.md",
     "movie-finder/node_modules/@tybys/wasm-util/lib/cjs/wasi/util.js",
     "movie-finder/node_modules/@tybys/wasm-util/lib/cjs/wasi/types.js",
     "movie-finder/node_modules/@tybys/wasm-util/lib/cjs/wasi/rights.js",
@@ -194,9 +199,6 @@
     "movie-finder/node_modules/@tybys/wasm-util/lib/cjs/wasi/path.js",
     "movie-finder/node_modules/@tybys/wasm-util/lib/cjs/wasi/fs.js",
     "movie-finder/node_modules/@tybys/wasm-util/lib/cjs/wasi/fd.js",
-    "movie-finder/node_modules/@tybys/wasm-util/lib/cjs/wasi/error.js",
-    "movie-finder/node_modules/@tybys/wasm-util/lib/cjs/webassembly.js",
-    "movie-finder/node_modules/@tybys/wasm-util/lib/cjs/wasi",
     "movie-finder/node_modules/eslint/README.md",
     "movie-finder/node_modules/eslint-plugin-react-hooks/README.md",
     "movie-finder/node_modules/typescript-eslint/README.md",
@@ -220,8 +222,6 @@
     "movie-finder/node_modules/nanoid/README.md",
     "movie-finder/node_modules/@jridgewell/gen-mapping/README.md",
     "movie-finder/node_modules/@jridgewell/sourcemap-codec/README.md",
-    "movie-finder/node_modules/source-map-js/README.md",
-    "movie-finder/node_modules/flatted/golang/README.md",
     "movie-finder/src/assets/vite.svg",
     "movie-finder/src/assets/react.svg",
     "movie-finder/src/assets/hero.png",

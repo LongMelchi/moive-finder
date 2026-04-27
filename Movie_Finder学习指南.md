@@ -327,7 +327,7 @@ git commit -m "chore: 初始化项目 - Vite + React + TypeScript 脚手架"
 git remote add origin https://github.com/你的用户名/movie-finder.git
 
 # 推送到 GitHub
-git push -u origin main
+git push -u origin master
 ```
 
 #### 涉及指令与含义
@@ -471,10 +471,10 @@ git pull origin main
 
 #### 阶段 1 检查清单
 
-- [ ] `src/types/movie.ts` 文件存在，包含 Movie 和 MovieDetails 接口
-- [ ] App.tsx 中能正确导入和使用 Movie 类型
-- [ ] 页面能显示测试数据
-- [ ] 两个分支都推送到 GitHub
+- [x] `src/types/movie.ts` 文件存在，包含 Movie 和 MovieDetails 接口
+- [x] App.tsx 中能正确导入和使用 Movie 类型
+- [x] 页面能显示测试数据
+- [x] 两个分支都推送到 GitHub
 
 ---
 

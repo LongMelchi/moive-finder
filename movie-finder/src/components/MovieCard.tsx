@@ -1,25 +1,26 @@
-import type { Movie } from '../types/movie';
+// src/components/MovieCard.tsx
 import { Link } from 'react-router-dom';
+import type { Movie } from '../types/movie';
 
-// 定义了 MovieCard 组件的 props 类型：需要一个 movie 属性，类型是 Movie
 interface MovieCardProps {
   movie: Movie;
 }
 
-// React.FC<MovieCardProps>这是一个React函数组件(Function Component)它接收的props类型是 MovieCardProps
-// ({ movie }) 中的大括号就是解构赋值（Destructuring）的语法
-// ({ movie }) 等价于：从传入的props对象中，直接拆出movie这个属性 。
 const MovieCard: React.FC<MovieCardProps> = ({ movie }) => {
   return (
-    <div>
-      <Link to={`/movies/${movie.imdbID}`}>
+    <div className="bg-white shadow-lg hover:shadow-xl transition-all rounded-lg overflow-hidden w-60">
+      <Link to={`/movies/${movie.imdbID}`} className="block">
         <img
           src={movie.Poster}
           alt={movie.Title}
-          style={{ width: '200px', height: '300px', objectFit: 'cover' }}
+          className="w-full h-80 object-cover transition-transform duration-300 hover:scale-105"
         />
-        <p>{movie.Title}</p>
-        <p>{movie.Year}</p>
+        <div className="p-4 text-center">
+          <p className="text-lg font-semibold text-gray-800">
+            {movie.Title}
+          </p>
+          <p className="text-gray-600">{movie.Year}</p>
+        </div>
       </Link>
     </div>
   );

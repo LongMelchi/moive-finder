@@ -1,4 +1,5 @@
 import type { Movie } from '../types/movie';
+import { Link } from 'react-router-dom';
 
 // 定义了 MovieCard 组件的 props 类型：需要一个 movie 属性，类型是 Movie
 interface MovieCardProps {
@@ -11,13 +12,15 @@ interface MovieCardProps {
 const MovieCard: React.FC<MovieCardProps> = ({ movie }) => {
   return (
     <div>
-      <img
-        src={movie.Poster}
-        alt={movie.Title}
-        style={{ width: '200px', height: '300px', objectFit: 'cover' }}
-      />
-      <p>{movie.Title}</p>
-      <p>{movie.Year}</p>
+      <Link to={`/movies/${movie.imdbID}`}>
+        <img
+          src={movie.Poster}
+          alt={movie.Title}
+          style={{ width: '200px', height: '300px', objectFit: 'cover' }}
+        />
+        <p>{movie.Title}</p>
+        <p>{movie.Year}</p>
+      </Link>
     </div>
   );
 };
